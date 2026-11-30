@@ -11,7 +11,7 @@ namespace APIVerve.API.CitiesLookup
     public class CitiesLookupQueryOptions
     {
         /// <summary>
-        /// The city name for which you want to get the data (e.g., New York)
+        /// The city name to look up (e.g., New York). Accents are optional (Zurich finds Zürich), common former and informal names work (Bombay, Saigon, NYC), and a trailing ", ST" or ", Country" narrows the match (Dallas, TX or London, Canada)
         /// </summary>
         [JsonProperty("city")]
         public string City { get; set; }
