@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/citieslookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [city] (required) - The city name for which you want to get the data (e.g., New York)
+/// * [city] (required) - The city name to look up (e.g., New York). Accents are optional (Zurich finds Zürich), common former and informal names work (Bombay, Saigon, NYC), and a trailing ", ST" or ", Country" narrows the match (Dallas, TX or London, Canada)
 /// * [country] - Two-letter ISO country code to restrict matches to one country (e.g., US) [minLength: 2, maxLength: 2]
 /// * [limit] - Limit number of cities that match your search criteria [min: 1, max: 20]
 class CitieslookupClient {
