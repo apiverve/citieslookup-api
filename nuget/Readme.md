@@ -1,7 +1,7 @@
 Cities Lookup API
 ============
 
-Cities Lookup is a city search API that searches about 135,000 cities worldwide by name to find country codes, population counts and city size classifications, with an optional country filter. Paid plans add region codes, capital status, GeoJSON coordinates and up to 20 matches per search.
+Cities Lookup is a city search API that searches about 170,000 cities worldwide by name to find country codes, population counts and city size classifications, with an optional country filter. Paid plans add region codes, capital status, GeoJSON coordinates and up to 20 matches per search.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.CitiesLookup.svg)](https://www.nuget.org/packages/APIVerve.API.CitiesLookup)
